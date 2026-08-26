@@ -1,0 +1,1 @@
+select id,concat(first_name,'_',last_name) as name from dev_dbt.bronze.t_emp
